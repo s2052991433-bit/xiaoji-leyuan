@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="联系小鸡乐园并提交预约信息：家长姓名、联系电话、孩子年龄、预约日期、场次、课程和备注。" />
+    <title>联系我们与预约入口｜小鸡乐园</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="../index.html#top" aria-label="返回小鸡乐园首页">
+        <span class="brand-mark" aria-hidden="true">小</span>
+        <span>
+          <strong>小鸡乐园</strong>
+          <small>酉山有鸡</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="主导航" data-nav>
+        <a href="intro.html">乐园介绍</a>
+        <a href="courses.html">核心课程</a>
+        <a href="zones.html">乐园分区</a>
+        <a href="tickets.html">门票信息</a>
+        <a class="nav-cta is-active" href="contact.html">预约体验</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-band compact">
+        <p class="breadcrumb"><a href="../index.html">首页</a> / 联系我们与预约入口</p>
+        <p class="eyebrow">联系我们</p>
+        <h1>预约一场小鸡主题自然研学体验</h1>
+        <p class="hero-copy">当前为静态官网第一版，表单提交后会显示前端提示，后续可接入微信、企业微信、表单系统或后台管理。</p>
+      </section>
+
+      <section class="section booking-section">
+        <div class="booking-layout">
+          <div class="contact-panel">
+            <p class="eyebrow">预约信息</p>
+            <h2>浙江宁波 · 酉山有鸡小鸡乐园</h2>
+            <p>电话、微信和二维码区域先预留，等真实信息确认后可以直接替换。</p>
+            <dl>
+              <div>
+                <dt>地址</dt>
+                <dd>浙江宁波 · 酉山有鸡小鸡乐园</dd>
+              </div>
+              <div>
+                <dt>电话</dt>
+                <dd>待补充</dd>
+              </div>
+              <div>
+                <dt>微信</dt>
+                <dd>待补充</dd>
+              </div>
+              <div>
+                <dt>营业时间</dt>
+                <dd>上午场 9:00-12:00，下午场 14:00-17:00，具体以预约为准</dd>
+              </div>
+            </dl>
+            <div class="qr-placeholder" aria-label="微信二维码占位">
+              <span>微信二维码占位</span>
+            </div>
+          </div>
+
+          <form class="booking-form" data-booking-form>
+            <div class="form-row">
+              <label for="parentName">家长姓名</label>
+              <input id="parentName" name="parentName" type="text" placeholder="请输入家长姓名" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">联系电话</label>
+              <input id="phone" name="phone" type="tel" placeholder="请输入联系电话" required />
+            </div>
+            <div class="form-row">
+              <label for="childAge">孩子年龄</label>
+              <input id="childAge" name="childAge" type="text" placeholder="例如：6岁" required />
+            </div>
+            <div class="form-row">
+              <label for="date">预约日期</label>
+              <input id="date" name="date" type="date" required />
+            </div>
+            <div class="form-row">
+              <label for="session">预约场次</label>
+              <select id="session" name="session" required>
+                <option value="">请选择场次</option>
+                <option value="上午场 9:00-12:00">上午场 9:00-12:00</option>
+                <option value="下午场 14:00-17:00">下午场 14:00-17:00</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="course">课程选择</label>
+              <select id="course" name="course" required>
+                <option value="">请选择课程</option>
+                <option value="散客预约门票 9.9元">散客预约门票 9.9元</option>
+                <option value="小班化研学课程 368元/人">小班化研学课程 368元/人</option>
+                <option value="含孵化器和种蛋课程 498元/人">含孵化器和种蛋课程 498元/人</option>
+              </select>
+            </div>
+            <div class="form-row full">
+              <label for="message">备注</label>
+              <textarea id="message" name="message" rows="4" placeholder="可填写人数、孩子兴趣、特殊需求等"></textarea>
+            </div>
+            <button class="button primary full" type="submit">提交预约信息</button>
+            <p class="form-status" role="status" data-form-status></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 小鸡乐园 · 酉山有鸡</p>
+      <p><a href="../index.html">返回首页</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
